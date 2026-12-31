@@ -1,6 +1,6 @@
 ---
 name: audio-video-separate-subtitle
-version: v1.1
+version: 1.0.0
 agent_created: true
 description: 基于 ffmpeg + demucs，完成视频人声/伴奏分离、软硬字幕增删改、流检查与批量处理；不覆盖原文件，输出新文件。
 tags:

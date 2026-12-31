@@ -1,0 +1,34 @@
+name: audio-video-separate-subtitle
+displayName: 音视频人声分离与字幕处理
+slug: audio-video-separate-subtitle
+version: 1.0.0
+description: "基于 ffmpeg + demucs，完成视频人声/伴奏分离、软硬字幕增删改、流检查与批量处理；不覆盖原文件，输出新文件。"
+summary: "视频消人声做伴奏，加/提/删/改软硬字幕，ffprobe 流检查与批量处理，全部输出新文件不覆盖原片。"
+author: wxjiao-live
+category: design-media
+tags:
+  - ffmpeg
+  - demucs
+  - audio
+  - vocal
+  - subtitle
+  - 视频
+  - 伴奏
+  - 字幕
+triggers:
+  - 人声分离
+  - 消人声
+  - 做伴奏
+  - 提取字幕
+  - 加字幕
+  - 硬字幕
+  - 软字幕
+  - 去掉字幕
+  - 改字幕
+license: MIT
+homepage: https://github.com/wxjiao-live/audio-video-separate-subtitle
+icon: icon.png
+permissions:
+  - 调用本机 ffmpeg / ffprobe 处理音视频
+  - 调用 demucs 分离人声与伴奏（首次运行会下载约 300MB 模型）
+  - 读取本地音视频与字幕文件，仅写入新文件，不修改原始文件
